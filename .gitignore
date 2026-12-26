@@ -1,0 +1,7 @@
+# Executáveis gerados na compilação (os fontes são .cpp)
+*
+!*.*
+!*/
+*.exe
+*.out
+*.o
