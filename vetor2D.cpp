@@ -66,7 +66,7 @@ public:
 Vetor2D operator*(double k, const Vetor2D &outro)
 {
     Vetor2D mult;
-    mult.x = k * outfunc.basicSalaryro.x;
+    mult.x = k * outro.x;
     mult.y = k * outro.y;
     return mult;
 }
